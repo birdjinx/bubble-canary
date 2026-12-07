@@ -6,12 +6,12 @@
   "fed_balance_sheet": 6.738,
   "yield_curve_10y2y": 22.0,
   "t10y_yield": 5.08,
-  "dxy": 104.94,
+  "dxy": 104.93,
   "nasdaq_concentration": 47.6,
   "sp500_rsi": 44.7,
   "sp500_ma200_dist": -1.0,
   "fed_gap": 0.98,
   "fed_funds_rate": 3.88,
-  "updated_at": "2026-12-05T03:15:41.613079",
+  "updated_at": "2026-12-07T06:46:23.283583",
   "data_source": "FRED + Yahoo Finance"
 }
